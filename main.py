@@ -6,4 +6,7 @@ CHAT_ID = os.environ.get("CHAT_ID")
 
 bot = telebot.TeleBot(TOKEN)
 
-bot.send_message(CHAT_ID, "Куфар-бот запущен 🚀")
+if TOKEN and CHAT_ID:
+    bot.send_message(CHAT_ID, "Куфар-бот запущен 🚀")
+else:
+    print("TOKEN или CHAT_ID не заданы")
